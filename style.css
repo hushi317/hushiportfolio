@@ -1,0 +1,201 @@
+/* ----- FONT IMPORT ----- */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Play:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+
+/* ----- BODY ----- */
+body{
+	font-family: "Delius", cursive;
+	color: #47476b;
+	background-color: #BCE2F1;
+	margin: 0;
+	border-top: 10px dotted #63829c;
+	border-bottom: 10px dotted #63829c;
+}
+
+/* ----- HEADINGS ----- */
+header{
+	background-color: #8EA6B9;
+	color: #FFFFFF;
+	text-align:center;
+}
+header h1{
+	line-height: 200%;
+	margin: 0;
+	color: white;
+	text-shadow: 2px 2px 5px black;
+}
+
+/* ----- Navigation ----- */ 
+  nav{
+    text-align: center;
+    background-color: #D3E9F3;
+    border-top: 3px dotted white;
+    border-bottom: 3px dotted white;
+    line-height: 200%;
+    padding: 5px;
+  }
+  nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 8px 0;
+  }
+  nav li{
+    display: inline;
+    padding: 10px;
+  }
+  nav a{
+    text-decoration: none;
+  }
+  nav a:link{
+    color: #9999ff;
+  }
+  nav a:visited{
+    color: #9999ff;
+  }
+  nav a:hover{
+    color: #f233df;
+  }
+  nav a:active{
+    color: #FFFFFF;
+  }
+
+/* ------ MAIN ----- */
+main{
+	max-width: 1000px;
+	margin: 0px auto;
+	padding: 10px;
+}
+
+/* ----- FOOTER ----- */
+footer{
+	text-align:center;
+	max-width: 1000px;
+	margin: 30px auto;
+	padding: 10px;
+	font-style: italic;
+   clear: both;
+}
+
+/* ----- HEADINGS 2 ----- */
+h1{
+	font-family: "Delius", cursive;
+	color: white;
+	text-shadow: 4px 4px 5px black;
+	text-align: center;
+}
+h2{
+	font-family: "Delius", cursive;
+	color: white;
+	text-shadow: 2px 2px 5px black;
+	text-align: center;
+}
+h3{
+	font-family: "Delius", cursive;
+	color: #47476b;
+	text-align: none;
+	font-weight: bold;
+	font-size: 30px;
+}
+h4{
+	font-family: "Delius", cursive;
+	color: #333399;
+	text-align: none;
+	font-size: 18px;
+}
+
+/* ----- EXTRAS ----- */
+b{
+	font-family: "Open Sans", sans-serif;
+	color: #47476b;
+	font-weight: bold;
+}
+.game-controls {
+  text-align: center;
+  margin-top: 15px;
+}
+.myButton{
+	background-color: #cc99ff;
+	color: white;
+	padding: 12px 20px;
+	font-size: 12px;
+	border: solid, white;
+	border-radius: 20px;
+	margin: 5px;
+}
+
+/* ----- Website Links except the nav ----- */
+
+a:link{
+  color: #9999ff;
+}
+a:visited{
+  color: #9999ff;
+}
+a:hover{
+  color: #f233df;
+}
+a:active{
+  color: #FFFFFF;
+}
+
+/* ----- This is the CSS for the hero image ----- */
+.home-hero1{
+	background-image: url(images/background-couple2.jpg);
+	background-size: cover;
+	background-position: center 10%;
+	clear: both;
+}
+.home-hero1 h1{
+	font-family: 'Delius', cursive;
+	color: white;
+	font-size: 60px;
+	text-shadow: 2px 2px 2 px black;
+	test-align: center;
+	padding: 50px 0;
+	margin: 0;
+}
+.home-hero2{
+	background-image: url(images/background-couple2.jpg);
+	background-size: cover;
+	background-position: center 70%;
+	clear: both;
+	padding: 80px;
+}
+.home-hero2 h1{
+	font-family: 'Delius', cursive;
+	color: white;
+	font-size: 40px;
+	text-shadow: 2px 2px 2px black;
+	test-align: center;
+	margin: 0;
+}
+
+/* ----- FLOATS ----- */
+.float-right{
+	float: right;
+	max-width: 40%;
+	height: auto;
+	box-shadow: 10px 10px 10px #5c5c8a;
+	border: 10px solid #9999ff;
+	border-radius: 50px;
+	margin: 30px;
+}
+
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+  h1{
+    font-size: 1.8em;
+  }
+  h2{
+    font-size: 1.5em;
+  }
+}
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+  h1{
+    font-size: 1.5em;
+  }
+    h2{
+    font-size: 1.0em;
+  }
+}
